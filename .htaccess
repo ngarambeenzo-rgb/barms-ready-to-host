@@ -1,0 +1,3 @@
+# BarMS Pro — .htaccess
+DirectoryIndex index.php
+Options -Indexes
